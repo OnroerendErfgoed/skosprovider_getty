@@ -1,0 +1,77 @@
+{
+  "id": "https://data.getty.edu/vocab/ulan/500115588",
+  "type": "Person",
+  "_label": "Gogh, Vincent van",
+  "classified_as": [
+    {
+      "id": "http://vocab.getty.edu/aat/300111175",
+      "type": "Type",
+      "_label": "Dutch (culture or style)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300020929",
+      "type": "Type",
+      "_label": "Netherlandish"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300111188",
+      "type": "Type",
+      "_label": "French (culture or style)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300024979",
+      "type": "Type",
+      "_label": "people (agents)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300189559",
+      "type": "Type",
+      "_label": "male"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300112172",
+      "type": "Type",
+      "_label": "draftsmen (artists)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300025103",
+      "type": "Type",
+      "_label": "artists (visual artists)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300025136",
+      "type": "Type",
+      "_label": "painters (artists)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300264850",
+      "type": "Type",
+      "_label": "graphic artists"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300025164",
+      "type": "Type",
+      "_label": "printmakers"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300386253",
+      "type": "Type",
+      "_label": "art dealers"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300025174",
+      "type": "Type",
+      "_label": "etchers"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300025175",
+      "type": "Type",
+      "_label": "lithographers"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300386217",
+      "type": "Type",
+      "_label": "genre artists"
+    }
+  ]
+}

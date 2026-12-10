@@ -1,0 +1,67 @@
+{
+  "id": "https://data.getty.edu/vocab/tgn/7018159",
+  "type": "Place",
+  "_label": "Venezia",
+  "classified_as": [
+    {
+      "id": "http://vocab.getty.edu/aat/300261086",
+      "type": "Type",
+      "_label": "administrative entities"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300005135",
+      "type": "Type",
+      "_label": "cultural centres (buildings)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300008389",
+      "type": "Type",
+      "_label": "cities"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300179493",
+      "type": "Type",
+      "_label": "republics"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300263063",
+      "type": "Type",
+      "_label": "World Heritage Sites"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300387064",
+      "type": "Type",
+      "_label": "first level subdivisions (political entities)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300387220",
+      "type": "Type",
+      "_label": "regional capitals"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300387223",
+      "type": "Type",
+      "_label": "provincial capitals"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300387275",
+      "type": "Type",
+      "_label": "military centres"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300387286",
+      "type": "Type",
+      "_label": "trade centers"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300387330",
+      "type": "Type",
+      "_label": "communes (administrative)"
+    },
+    {
+      "id": "http://vocab.getty.edu/aat/300008347",
+      "type": "Type",
+      "_label": "inhabited places"
+    }
+  ]
+}

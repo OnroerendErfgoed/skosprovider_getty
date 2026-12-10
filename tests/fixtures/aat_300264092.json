@@ -1,0 +1,12 @@
+{
+  "id": "https://data.getty.edu/vocab/aat/300264092",
+  "type": "Type",
+  "_label": "Objects Facet",
+  "classified_as": [
+    {
+      "id": "http://vocab.getty.edu/aat/300386699",
+      "type": "Type",
+      "_label": "facets (controlled vocabulary)"
+    }
+  ]
+}

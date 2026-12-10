@@ -7,7 +7,14 @@ This library offers an implementation of the
 :class:`skosprovider.providers.VocabularyProvider` interface based on the 
 `Getty Vocabularies <http://vocab.getty.edu>`_. It reduces the complex 
 vocabularies like :term:`AAT` and :term:`TGN` to a basic :term:`SKOS` version
-of them. 
+of them.
+
+.. note::
+
+    Getty replaced its SKOS/GVP data with Linked Art. Since version 2.0.0
+    this library only supports looking up a concept or collection by id or
+    uri, with a single label. Free text search, hierarchies, notes,
+    relations and matches are not supported.
 
 Supported Getty thesauri:
 

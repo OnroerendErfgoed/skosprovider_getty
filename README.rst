@@ -30,6 +30,13 @@ Supported Getty thesauri:
 * `Union List of Artist Names (ULAN)`__
 
 
+.. note::
+
+   Since 2.0.0 this provider has limited functionality: Getty replaced its
+   SKOS data with Linked Art. Only looking up a concept by id or uri works,
+   with a single label. Free text search and hierarchies are not supported.
+   See CHANGES.rst.
+
 __ http://vocab.getty.edu/aat
 __ http://vocab.getty.edu/tgn
 __ http://vocab.getty.edu/ulan

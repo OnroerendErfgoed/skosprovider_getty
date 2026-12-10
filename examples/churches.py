@@ -22,8 +22,3 @@ print('All Labels')
 print('----------')
 for lang in churches.labels:
     print(lang.language + ': ' + lang.label + ' [' + lang.type + ']')
-
-print('All Notes')
-print('---------')
-for n in churches.notes:
-    print(n.language + ': ' + n.note + ' [' + n.type + ']')

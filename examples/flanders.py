@@ -22,8 +22,3 @@ print('Labels')
 print('------')
 for lang in flanders.labels:
     print(lang.language + ': ' + lang.label + ' [' + lang.type + ']')
-
-print('Notes')
-print('-----')
-for n in flanders.notes:
-    print(n.language + ': ' + n.note + ' [' + n.type + ']')
