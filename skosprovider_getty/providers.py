@@ -6,7 +6,8 @@ the Getty Vocabularies (AAT, TGN and ULAN).
 .. note::
     Getty replaced its SKOS/GVP data with Linked Art. This provider only
     supports looking up a single concept or collection by id or uri. Free
-    text search, hierarchies, notes, relations and matches are not supported.
+    text search, hierarchies, notes, relations and matches are temporarily
+    not supported.
 """
 
 import logging
@@ -69,10 +70,10 @@ class GettyProvider(VocabularyProvider):
 
         Only the id, uri, concept_scheme and one label are filled in.
 
-        :param (str) id: integer id of the :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Concept`
-        :param change_notes: Ignored, kept for backwards compatibility.
-        :return: corresponding :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Concept`.
-            Returns False if non-existing id
+        :param (str) id: integer id of the :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Collection`
+        :param change_notes: Ignored: change notes are temporarily not supported.
+        :return: corresponding :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Collection`.
+            Returns False if the id is not numeric or does not exist.
         """
         id = str(id)
         if not id.isdigit():
@@ -86,8 +87,9 @@ class GettyProvider(VocabularyProvider):
     def get_by_uri(self, uri, change_notes=False):
         """Get a :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Collection` by uri
 
-        :param (str) uri: string uri of the :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Concept`
-        :return: corresponding :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Concept`.
+        :param (str) uri: string uri of the :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Collection`
+        :param change_notes: Ignored: change notes are temporarily not supported.
+        :return: corresponding :class:`skosprovider.skos.Concept` or :class:`skosprovider.skos.Collection`.
             Returns False if the uri does not belong to this provider or does not exist.
         """
         if not uri.startswith(self.concept_scheme.uri):
@@ -97,8 +99,8 @@ class GettyProvider(VocabularyProvider):
     def find(self, query, **kwargs):
         """Find a concept or collection by id or uri.
 
-        Free text search is not supported: Getty no longer offers an index
-        for it. The `label` key of the query is interpreted as an id or a uri
+        Free text search is temporarily not supported: Getty no longer offers
+        an index for it. The `label` key of the query is interpreted as an id or a uri
         of this conceptscheme. Anything else returns an empty list.
 
         .. code-block:: python
@@ -112,10 +114,10 @@ class GettyProvider(VocabularyProvider):
             * `label`: An id or uri of a concept or collection.
             * `type`: Limit the search to certain SKOS elements. If not \
                 present `all` is assumed: `concept`, `collection` or `all`.
-            * `collection`: Validated, but not supported: returns an empty list.
-            * `matches`: Validated, but not supported: returns an empty list.
+            * `collection`: Validated, but temporarily not supported: returns an empty list.
+            * `matches`: Validated, but temporarily not supported: returns an empty list.
 
-        :returns: A :class:`lst` with at most one dict with the keys
+        :returns: A :class:`list` with at most one dict with the keys
             `id`, `uri`, `type` and `label`.
         """
         type_c = query.get('type', 'all')
@@ -166,19 +168,19 @@ class GettyProvider(VocabularyProvider):
         return False
 
     def get_top_concepts(self, **kwargs):
-        """Not supported: always returns an empty list."""
+        """Temporarily not supported: always returns an empty list."""
         return []
 
     def get_top_display(self, **kwargs):
-        """Not supported: always returns an empty list."""
+        """Temporarily not supported: always returns an empty list."""
         return []
 
     def get_children_display(self, id, **kwargs):
-        """Not supported: always returns an empty list."""
+        """Temporarily not supported: always returns an empty list."""
         return []
 
     def expand(self, id):
-        """Not supported: always returns False."""
+        """Temporarily not supported: always returns False."""
         return False
 
 

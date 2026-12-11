@@ -16,7 +16,6 @@ keywords = ["rdf", "skos", "skosprovider", "vocabularies", "thesauri"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python",
-    "Framework :: Pyramid",
     "Topic :: Internet :: WWW/HTTP",
     "Topic :: Internet :: WWW/HTTP :: WSGI :: Application",
     "Programming Language :: Python :: 3.11",

@@ -1,7 +1,7 @@
 #!/usr/bin/python
 """
 This script demonstrates using the AATProvider to find a concept by id or uri.
-Free text search is not supported.
+Free text search is temporarily not supported.
 """
 
 from skosprovider_getty.providers import AATProvider

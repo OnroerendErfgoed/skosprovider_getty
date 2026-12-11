@@ -34,7 +34,7 @@ Glossary
     More information: http://www.getty.edu
 
    AAT
-    `The Art & Architecture Thesaurus <http://vocab.getty.edu/aat>/`__. 
+    `The Art & Architecture Thesaurus <http://vocab.getty.edu/aat/>`__. 
     A vocabulary provided by the :term:`Getty`.
 
    TGN
