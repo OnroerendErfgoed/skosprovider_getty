@@ -1,0 +1,12 @@
+{
+  "id": "https://data.getty.edu/vocab/aat/300007466",
+  "type": "Type",
+  "_label": "churches (buildings)",
+  "classified_as": [
+    {
+      "id": "http://vocab.getty.edu/aat/300458857",
+      "type": "Type",
+      "_label": "concepts"
+    }
+  ]
+}

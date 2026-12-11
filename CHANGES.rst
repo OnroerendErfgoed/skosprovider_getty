@@ -1,3 +1,29 @@
+2.0.0 (unreleased)
+------------------
+
+Getty replaced its SKOS/GVP Linked Data and SPARQL endpoint with Linked Art.
+This release is a reduced quick fix that only supports what is needed to
+match against the Getty vocabularies (e.g. in Atramhasis).
+
+- `get_by_id` and `get_by_uri` read the Linked Art JSON (`{vocab}/{id}.json`).
+  The returned concept or collection only has an id, uri, conceptscheme and
+  one `prefLabel` with language `und`. A non-numeric id returns `False`
+  without a request. Facets, hierarchy names and guide
+  terms are returned as collections.
+- `get_by_uri` returns `False` without a request for uris outside the
+  provider's conceptscheme.
+- `find` only looks up an id or uri passed as `label`. Free text search,
+  `collection` and `matches` queries are temporarily not supported and
+  return an empty list.
+- `get_top_concepts`, `get_top_display` and `get_children_display` are
+  temporarily not supported and return an empty list, `expand` returns
+  `False`.
+- Breaking: removed `SubClassCollector`, the `subclasses` keyword,
+  `conceptscheme_from_uri`, `uri_to_graph`, `things_from_graph` and the
+  rdflib dependency. Notes, sources, relations, matches and change notes are
+  temporarily not available.
+- Fix the altLabel of the TGN conceptscheme (was `AAT`, now `TGN`).
+
 1.3.1 (2025-12-12)
 ------------------
 

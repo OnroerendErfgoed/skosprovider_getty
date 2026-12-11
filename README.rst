@@ -5,8 +5,8 @@ skosprovider_getty
         :target: https://pypi.python.org/pypi/skosprovider_getty
 .. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.7003715.svg
         :target: https://doi.org/10.5281/zenodo.7003715
-.. image:: https://app.travis-ci.com/OnroerendErfgoed/skosprovider_getty.svg?branch=develop
-        :target: https://app.travis-ci.com/OnroerendErfgoed/skosprovider_getty
+.. image:: https://github.com/OnroerendErfgoed/skosprovider_getty/actions/workflows/skosprovider_getty.yaml/badge.svg
+        :target: https://github.com/OnroerendErfgoed/skosprovider_getty/actions/workflows/skosprovider_getty.yaml
 .. image:: https://coveralls.io/repos/github/OnroerendErfgoed/skosprovider_getty/badge.svg?branch=develop
         :target: https://coveralls.io/github/OnroerendErfgoed/skosprovider_getty?branch=develop
 
@@ -29,6 +29,13 @@ Supported Getty thesauri:
 * `The Getty Thesaurus of Geographic Names (TGN)`__
 * `Union List of Artist Names (ULAN)`__
 
+
+.. note::
+
+   Since 2.0.0 this provider has limited functionality: Getty replaced its
+   SKOS data with Linked Art. Only looking up a concept or collection by id
+   or uri works, with a single label. Free text search, hierarchies, notes,
+   relations and matches are temporarily not supported. See CHANGES.rst.
 
 __ http://vocab.getty.edu/aat
 __ http://vocab.getty.edu/tgn

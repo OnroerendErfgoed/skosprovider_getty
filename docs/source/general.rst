@@ -7,7 +7,16 @@ This library offers an implementation of the
 :class:`skosprovider.providers.VocabularyProvider` interface based on the 
 `Getty Vocabularies <http://vocab.getty.edu>`_. It reduces the complex 
 vocabularies like :term:`AAT` and :term:`TGN` to a basic :term:`SKOS` version
-of them. 
+of them.
+
+.. note::
+
+    Getty replaced its SKOS/GVP data with Linked Art. Since version 2.0.0
+    this library only supports looking up a concept or collection by id or
+    uri, with a single label. Free text search, hierarchies (top concepts,
+    children, :meth:`~skosprovider_getty.providers.GettyProvider.expand`),
+    collection and matches queries, notes, sources, relations and matches
+    are temporarily not supported.
 
 Supported Getty thesauri:
 
@@ -46,7 +55,8 @@ Using AATProvider
 -----------------
 
 The :class:`~skosprovider_getty.providers.AATProvider` is a provider for 
-the :term:`AAT`. Its use is identical to all other SKOSProviders.
+the :term:`AAT`. Its use is identical to all other SKOSProviders, within
+the limits described above.
 
 .. literalinclude:: ../../examples/churches.py
    :language: python
@@ -55,7 +65,8 @@ Using TGNProvider
 -----------------
 
 The :class:`~skosprovider_getty.providers.TGNProvider` is a provider for 
-the :term:`TGN`. Its use is identical to all other SKOSProviders.
+the :term:`TGN`. Its use is identical to all other SKOSProviders, within
+the limits described above.
 
 .. literalinclude:: ../../examples/flanders.py
    :language: python
@@ -64,7 +75,8 @@ Using ULANProvider
 ------------------
 
 The :class:`~skosprovider_getty.providers.ULANProvider` is a provider for 
-the :term:`ULAN`. Its use is identical to all other SKOSProviders.
+the :term:`ULAN`. Its use is identical to all other SKOSProviders, within
+the limits described above.
 
 .. literalinclude:: ../../examples/tolkien.py
    :language: python
@@ -72,6 +84,9 @@ the :term:`ULAN`. Its use is identical to all other SKOSProviders.
 
 Finding concepts or collections
 -------------------------------
+
+Only looking up a concept or collection by id or uri is supported. Free text
+search is temporarily not supported.
 
 See the :meth:`skosprovider_getty.providers.GettyProvider.find` method for
 a detailed description of how this works.
@@ -82,11 +97,9 @@ a detailed description of how this works.
 Using expand()
 --------------
 
-The expand methods return the id's of all the concepts that are narrower 
-concepts of a certain concept or collection.
-
-See the :meth:`skosprovider_getty.providers.GettyProvider.expand` method for
-a detailed description of how this works.
-
-.. literalinclude:: ../../examples/expand.py
-   :language: python
+:meth:`skosprovider_getty.providers.GettyProvider.expand` is temporarily not
+supported and always returns `False`. The same goes for
+:meth:`~skosprovider_getty.providers.GettyProvider.get_top_concepts`,
+:meth:`~skosprovider_getty.providers.GettyProvider.get_top_display` and
+:meth:`~skosprovider_getty.providers.GettyProvider.get_children_display`,
+which always return an empty list.
